@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Aapson Santos — CV</title>
+<style>
+:root{
+  --bg:#0B0714; --surface:rgba(20,16,31,.92); --surface-2:rgba(167,139,250,.05);
+  --fg:#EFE9FF; --muted:#B9B0D6; --line:rgba(167,139,250,.22); --line-soft:rgba(167,139,250,.12);
+  --a1:#A78BFA; --a2:#D9F03A; --a3:#C8743C;
+  --font:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+*{ box-sizing:border-box; }
+html,body{
+  margin:0; padding:0;
+  background:
+    radial-gradient(1100px 620px at 10% -10%, rgba(167,139,250,.18), transparent 60%),
+    radial-gradient(900px 520px at 100% 0%, rgba(217,240,58,.08), transparent 55%),
+    radial-gradient(700px 700px at 96% 100%, rgba(200,116,60,.10), transparent 60%),
+    var(--bg);
+  background-attachment:fixed;
+  color:var(--fg);
+  font-family:var(--sans);
+  font-size:16.5px; line-height:1.72; letter-spacing:.2px;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+}
+.wrap{ max-width:1040px; margin:0 auto; padding:3rem 1.4rem 6rem; display:grid; grid-template-columns:300px 1fr; gap:3rem; align-items:start; }
+@media (max-width:820px){ .wrap{ grid-template-columns:1fr; gap:2rem; padding-top:2rem; } }
+
+/* ===== SIDEBAR ===== */
+.side{ position:sticky; top:2.5rem; display:flex; flex-direction:column; gap:1.1rem; }
+@media (max-width:820px){ .side{ position:static; } }
+.photo{ width:148px; height:148px; border-radius:50%; object-fit:cover; border:2px solid var(--a1);
+  box-shadow:0 0 0 3px rgba(233,217,255,.12), 0 0 26px -6px var(--a1); display:block; }
+@media print{
+  .photo{ border-radius:50% !important; object-fit:fill !important; object-position:center !important;
+    clip-path:circle(50% at 50% 50%) !important; -webkit-clip-path:circle(50% at 50% 50%) !important;
+    width:148px !important; height:148px !important; overflow:hidden !important; }
+}
+.name{ font-family:var(--font); font-size:2rem; font-weight:700; margin:.4rem 0 0; color:var(--fg); line-height:1.1; }
+.role{ color:var(--a1); font-style:italic; font-weight:500; margin:.15rem 0 0; font-size:1rem; }
+.contact{ list-style:none; padding:0; margin:.6rem 0 0; display:flex; flex-direction:column; gap:.55rem; }
+.contact li{ display:flex; align-items:flex-start; gap:.6rem; color:var(--muted); font-size:.95rem; }
+.contact li::before{ content:"◆"; color:var(--a2); font-size:.7rem; line-height:1.5; flex-shrink:0; }
+.contact a{ color:var(--a1); text-decoration:none; }
+.contact a:hover{ color:var(--a2); }
+.linkedin{ display:inline-flex; align-items:center; gap:.45rem; margin-top:.4rem; padding:.35rem .8rem; border:1px solid var(--line);
+  border-radius:999px; color:var(--a1); text-decoration:none; font-size:.85rem; background:rgba(167,139,250,.10); width:fit-content; }
+.linkedin:hover{ background:rgba(167,139,250,.18); }
+
+/* ===== MAIN ===== */
+.main{ min-width:0; }
+.sec{ margin-bottom:2.4rem; }
+.eyebrow{ font-family:var(--font); color:var(--a2); text-transform:uppercase; letter-spacing:.22em; font-size:.8rem; font-weight:600; margin:0 0 .9rem; }
+.about{ color:var(--muted); font-size:1.02rem; }
+.job{ border:1px solid var(--line); background:var(--surface); border-radius:16px; padding:1.3rem 1.4rem; margin-bottom:1.1rem;
+  box-shadow:0 18px 40px -30px rgba(0,0,0,.9); }
+.job .top{ display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; }
+.job h3{ font-family:var(--font); color:var(--fg); font-size:1.22rem; margin:0; font-weight:600; }
+.job .co{ color:var(--a1); font-weight:600; }
+.job .date{ color:var(--muted); font-size:.85rem; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.job .sum{ color:var(--muted); margin:.5rem 0 .7rem; font-size:.97rem; }
+.job ul{ margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:.45rem; }
+.job ul li{ position:relative; padding-left:1.4rem; color:var(--fg); font-size:.95rem; }
+.job ul li::before{ content:"◆"; position:absolute; left:0; top:0; color:var(--a2); font-size:.65rem; line-height:1.7; }
+.edu{ border:1px solid var(--line); background:var(--surface); border-radius:14px; padding:1rem 1.2rem; margin-bottom:.8rem; }
+.edu .inst{ color:var(--fg); font-weight:600; }
+.edu .meta{ color:var(--muted); font-size:.88rem; }
+.tags{ display:flex; flex-wrap:wrap; gap:.5rem; }
+.tag{ border:1px solid var(--line); border-radius:999px; padding:.3rem .8rem; font-size:.82rem; color:var(--muted); background:var(--surface-2); }
+.tag:hover{ border-color:var(--a2); }
+
+/* ===== MENU canto inferior esquerdo ===== */
+.menu{ position:fixed; left:1.1rem; bottom:1.4rem; display:flex; flex-direction:column; gap:.45rem; z-index:60; }
+.menu a{ display:inline-flex; padding:.45rem .85rem; border-radius:999px; background:rgba(167,139,250,.10);
+  border:1px solid var(--line); color:var(--muted); text-decoration:none; font-size:.8rem; font-family:var(--sans); transition:.2s; }
+.menu a:hover{ background:rgba(167,139,250,.2); color:var(--a1); }
+@media (max-width:820px){ .menu{ display:none; } }
+
+/* ===== PRINT / @page (PDF headless faithful) ===== */
+@page{ size:A4; margin:0; }
+@media print{
+  html,body{ background:var(--bg)!important; color:var(--fg)!important; font-size:11pt!important; line-height:1.55!important; }
+  .wrap{ display:block!important; max-width:none!important; margin:0!important; padding:0 1.8cm!important; }
+  .side{ position:static!important; break-inside:avoid!important; page-break-inside:avoid!important; }
+  .main{ position:static!important; break-before:auto!important; margin-top:1.2cm!important; }
+  .card,.job,.edu,.profile-card,.contact,.tags{ break-inside:avoid!important; page-break-inside:avoid!important; }
+  *{ overflow:visible!important; }
+  h2{ break-after:avoid!important; page-break-after:avoid!important; }
+  .card,.job,.profile-card{ box-shadow:none!important; border-width:1px!important; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- SIDEBAR -->
+  <aside class="side">
+    <img class="photo" src="profile.png" alt="Aapson Santos"/>
+    <div>
+      <h1 class="name">Aapson Santos</h1>
+      <p class="role">SAP FS-CD Consultant &amp; AI Agentic Engineer</p>
+    </div>
+    <ul class="contact">
+      <li>São Paulo, São Paulo, BR</li>
+      <li><a href="mailto:kaueaapsom@gmail.com">kaueaapsom@gmail.com</a></li>
+      <li>Portuguese, English, Spanish</li>
+    </ul>
+    <a class="linkedin" href="https://www.linkedin.com/in/aapson-santos-797364115" target="_blank" rel="noopener">in · LinkedIn</a>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <section class="sec" id="about">
+      <h2 class="eyebrow">About</h2>
+      <p class="about">Systems analyst with 8 years of SAP FS-CD / Business Partner expertise across insurance, coinsurance and reinsurance. I design and deliver recurring-collections solutions — failed-debit recovery, Pix and digital-wallet integration, reconciliation and clearing — acting as both functional analyst and solution architect inside agile delivery cells, having led a team of 4. In parallel I run AAPSON, a portfolio of AI-agent products: I own product strategy and architect multi-agent orchestration (Hermes, Claude Code/Codex), agent-skill engineering, and lean delivery pipelines. I connect deep insurance-billing domain knowledge with applied agentic automation.</p>
+    </section>
+
+    <section class="sec" id="work-experience">
+      <h2 class="eyebrow">Work Experience</h2>
+
+      <div class="job">
+        <div class="top">
+          <h3><span class="co">Founder &amp; Product Owner</span> — AAPSON</h3>
+          <span class="date">Jan 2026 — Present</span>
+        </div>
+        <p class="sum">Portfolio of AI-agent products. Owns product strategy and agent orchestration across the line.</p>
+        <ul>
+          <li>Avança SaaS — recurring-billing SaaS for PMEs (Stripe/Supabase billing engine).</li>
+          <li>ATLAS (engine: Sistema Aristóteles) — white-label AI-agent system delivering 5 role-based AI employees for businesses: reception, lead nurture, sales training, database reactivation, reviews/referrals.</li>
+          <li>Vitrine Certa — website generator for PMEs (GitHub Pages, no frameworks).</li>
+          <li>AprovaAI — Telegram approval agent.</li>
+          <li>AI Mentoring, Second Brain (Done-For-You), FS-CD Data Sanitation service.</li>
+          <li>Architects multi-agent orchestration (Hermes + subagents + scheduled crons), Claude Code/Codex integration, and agent-skill engineering.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="top">
+          <h3><span class="co">SAP FS-CD Consultant</span> — ConVista Consulting Brasil</h3>
+          <span class="date">Sep 2020 — Present</span>
+        </div>
+        <p class="sum">Functional analyst on AMS and evolutive/corrective demands for large insurance clients, bridging business and technical specification.</p>
+        <ul>
+          <li>Collections &amp; Disbursements AMS at Bradesco Seguros: incident resolution, root-cause analysis and batch-job tracking across the billing cycle.</li>
+          <li>Proposals, functional specification and delivery of small and large developments for the Zurich insurance client.</li>
+          <li>Business + functional specification, testing, homologation and hypercare in an agile cell focused on new billing forms (Pix Automático, digital wallets), leading a team of 4.</li>
+          <li>Internal and client training: authored enablement material and taught classes of 20+ people.</li>
+          <li>Integrated Business Partner, customer and vendor master data at COPACOL.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="top">
+          <h3><span class="co">Functional Analyst BP / FS-CD</span> — Indra</h3>
+          <span class="date">Feb 2020 — Sep 2020</span>
+        </div>
+        <p class="sum">Functional analyst for SAP FS-CD / Business Partner in insurance, with baseline and N2 batch-chain support.</p>
+        <ul>
+          <li>Proposal creation and process improvements for insurance billing.</li>
+          <li>Baseline service, support focal point, N2 service in the batch-chain shift.</li>
+          <li>Schedule preparation and control.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="top">
+          <h3><span class="co">Junior System Engineer</span> — Indra</h3>
+          <span class="date">Aug 2018 — Feb 2020</span>
+        </div>
+        <p class="sum">SAP demand control, SLA monitoring and management reporting.</p>
+        <ul>
+          <li>Controlled and monitored SAP demands, SLA and quality metrics.</li>
+          <li>Produced indicator reports and presentations for management.</li>
+          <li>Schedule preparation, client communication, focal point.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="top">
+          <h3><span class="co">Intern</span> — hoffmann</h3>
+          <span class="date">Jun 2017 — Aug 2018</span>
+        </div>
+        <p class="sum">Materials inspection and proposal development.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="skills">
+      <h2 class="eyebrow">Skills</h2>
+      <div class="tags">
+        <span class="tag">SAP FS-CD</span>
+        <span class="tag">SAP Business Partner (BP)</span>
+        <span class="tag">Insurance billing &amp; collections (recurring)</span>
+        <span class="tag">Coinsurance &amp; reinsurance processes</span>
+        <span class="tag">Pix / instant-payments integration</span>
+        <span class="tag">Digital wallets</span>
+        <span class="tag">SAP events / BAPIs / APIs</span>
+        <span class="tag">AMS &amp; evolutive/corrective demands</span>
+        <span class="tag">Agile delivery (scrum cells)</span>
+        <span class="tag">AI agent orchestration (Hermes, multi-agent)</span>
+        <span class="tag">Claude Code / Codex integration</span>
+        <span class="tag">Agent-skill engineering</span>
+        <span class="tag">Python (stdlib pipelines)</span>
+        <span class="tag">GitHub Pages / lean infrastructure</span>
+        <span class="tag">Training &amp; enablement (classes 20+)</span>
+      </div>
+    </section>
+
+    <section class="sec" id="education">
+      <h2 class="eyebrow">Education</h2>
+      <div class="edu">
+        <div class="inst">Universidade Federal do ABC (UFABC)</div>
+        <div class="meta">Engineering Management — Bachelor's (2016–2021)</div>
+      </div>
+      <div class="edu">
+        <div class="inst">Universidade Federal do ABC (UFABC)</div>
+        <div class="meta">Science and Technology — Bachelor's (2016–2020)</div>
+      </div>
+      <div class="edu">
+        <div class="inst">IMPA — Instituto Nacional de Matemática Pura e Aplicada</div>
+        <div class="meta">Mathematics — Scientific Initiation (2017)</div>
+      </div>
+      <div class="edu">
+        <div class="inst">Escola Adventista de Santo Amaro</div>
+        <div class="meta">High School (2013–2015)</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<nav class="menu">
+  <a href="#about">About</a>
+  <a href="#work-experience">Work Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+</nav>
+</body>
+</html>

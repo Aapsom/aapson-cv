@@ -1,0 +1,17 @@
+# Hermes runtime (não track)
+.hermes/
+node_modules/
+.git/
+*.log
+.env*
+
+# Screenshots/preview (validados, mas não vão pro GitHub Pages)
+preview*.png
+preview_*.png
+
+# Backup files
+index.html.bak*
+
+# Dados pessoais brutos nunca vao para o repo
+linkedin_raw*
+*.pdf

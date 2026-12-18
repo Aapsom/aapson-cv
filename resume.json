@@ -1,0 +1,182 @@
+{
+  "basics": {
+    "name": "Aapson Santos",
+    "label": "SAP FS-CD Consultant & AI Agentic Engineer",
+    "image": "profile.png",
+    "email": "kaueaapsom@gmail.com",
+    "url": "https://www.linkedin.com/in/aapson-santos-797364115",
+    "summary": "Systems analyst with 8 years of SAP FS-CD / Business Partner expertise across insurance, coinsurance and reinsurance. I design and deliver recurring-collections solutions — failed-debit recovery, Pix and digital-wallet integration, reconciliation and clearing — acting as both functional analyst and solution architect inside agile delivery cells, having led a team of 4. In parallel I run AAPSON, a portfolio of AI-agent products: I own product strategy and architect multi-agent orchestration (Hermes, Claude Code/Codex), agent-skill engineering, and lean delivery pipelines. I connect deep insurance-billing domain knowledge with applied agentic automation.",
+    "location": {
+      "city": "São Paulo",
+      "region": "São Paulo",
+      "countryCode": "BR"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "aapson-santos-797364115",
+        "url": "https://www.linkedin.com/in/aapson-santos-797364115"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "AAPSON",
+      "position": "Founder & Product Owner",
+      "startDate": "2026-01",
+      "summary": "Portfolio of AI-agent products. Owns product strategy and agent orchestration across the line.",
+      "highlights": [
+        "Avança SaaS — recurring-billing SaaS for PMEs (Stripe/Supabase billing engine).",
+        "ATLAS (engine: Sistema Aristóteles) — white-label AI-agent system delivering 5 role-based AI employees for businesses: reception, lead nurture, sales training, database reactivation, reviews/referrals.",
+        "Vitrine Certa — website generator for PMEs (GitHub Pages, no frameworks).",
+        "AprovaAI — Telegram approval agent.",
+        "AI Mentoring, Second Brain (Done-For-You), Faceless YouTube channels, Receita Zero (zero-infrastructure personal revenue arm), FS-CD Data Sanitation service.",
+        "Architects multi-agent orchestration (Hermes + subagents + scheduled crons), Claude Code/Codex integration, and agent-skill engineering."
+      ]
+    },
+    {
+      "name": "ConVista Consulting Brasil",
+      "position": "SAP FS-CD Consultant",
+      "startDate": "2020-09",
+      "summary": "Functional analyst on AMS and evolutive/corrective demands for large insurance clients, bridging business and technical specification.",
+      "highlights": [
+        "Collections & Disbursements AMS at Bradesco Seguros: incident resolution, root-cause analysis and batch-job tracking across the billing cycle.",
+        "Proposals, functional specification and delivery of small and large developments for the Zurich insurance client.",
+        "Business + functional specification, testing, homologation and hypercare in an agile cell focused on new billing forms (Pix Automático, digital wallets), leading a team of 4.",
+        "Internal and client training: authored enablement material and taught classes of 20+ people.",
+        "Integrated Business Partner, customer and vendor master data at COPACOL."
+      ]
+    },
+    {
+      "name": "Indra",
+      "position": "Functional Analyst BP / FS-CD",
+      "startDate": "2020-02",
+      "endDate": "2020-09",
+      "summary": "Functional analyst for SAP FS-CD / Business Partner in insurance, with baseline and N2 batch-chain support.",
+      "highlights": [
+        "Proposal creation and process improvements for insurance billing.",
+        "Baseline service, support focal point, N2 service in the batch-chain shift.",
+        "Schedule preparation and control."
+      ]
+    },
+    {
+      "name": "Indra",
+      "position": "Junior System Engineer",
+      "startDate": "2018-08",
+      "endDate": "2020-02",
+      "summary": "SAP demand control, SLA monitoring and management reporting.",
+      "highlights": [
+        "Controlled and monitored SAP demands, SLA and quality metrics.",
+        "Produced indicator reports and presentations for management.",
+        "Schedule preparation, client communication, focal point."
+      ]
+    },
+    {
+      "name": "hoffmann",
+      "position": "Intern",
+      "startDate": "2017-06",
+      "endDate": "2018-08",
+      "summary": "Materials inspection and proposal development.",
+      "highlights": [
+        "Material inspection and proposal development."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Universidade Federal do ABC (UFABC)",
+      "area": "Engineering Management",
+      "studyType": "Bachelor's",
+      "startDate": "2016",
+      "endDate": "2021"
+    },
+    {
+      "institution": "Universidade Federal do ABC (UFABC)",
+      "area": "Science and Technology",
+      "studyType": "Bachelor's",
+      "startDate": "2016",
+      "endDate": "2020"
+    },
+    {
+      "institution": "IMPA — Instituto Nacional de Matemática Pura e Aplicada",
+      "area": "Mathematics",
+      "studyType": "Scientific Initiation",
+      "startDate": "2017",
+      "endDate": "2017"
+    },
+    {
+      "institution": "Escola Adventista de Santo Amaro",
+      "area": "High School",
+      "studyType": "High School",
+      "startDate": "2013",
+      "endDate": "2015"
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "SAP FS-CD"
+    },
+    {
+      "name": "SAP Business Partner (BP)"
+    },
+    {
+      "name": "Insurance billing & collections (recurring)"
+    },
+    {
+      "name": "Coinsurance & reinsurance processes"
+    },
+    {
+      "name": "Pix / instant-payments integration"
+    },
+    {
+      "name": "Digital wallets"
+    },
+    {
+      "name": "SAP events / BAPIs / APIs"
+    },
+    {
+      "name": "AMS & evolutive/corrective demands"
+    },
+    {
+      "name": "Agile delivery (scrum cells)"
+    },
+    {
+      "name": "AI agent orchestration (Hermes, multi-agent)"
+    },
+    {
+      "name": "Claude Code / Codex integration"
+    },
+    {
+      "name": "Agent-skill engineering"
+    },
+    {
+      "name": "Python (stdlib pipelines)"
+    },
+    {
+      "name": "GitHub Pages / lean infrastructure"
+    },
+    {
+      "name": "Training & enablement (classes 20+)"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Portuguese",
+      "fluency": "Native or Bilingual"
+    },
+    {
+      "language": "English",
+      "fluency": "Full Professional"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Elementary"
+    }
+  ],
+  "interests": [],
+  "references": []
+}

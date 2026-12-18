@@ -1,0 +1,216 @@
+/* Acid Circuit — AAPSON brand theme for JSON Resume (Design Director v2) */
+/* Fraunces loaded via Google Fonts @import in <head>, not here */
+
+:root{
+  --bg:#0B0714;
+  --bg2:#08060F;
+  --surface:#14101F;
+  --fg:#EFE9FF;
+  --a1:#A78BFA;   /* violet */
+  --a2:#D9F03A;   /* chartreuse */
+  --a3:#C8743C;   /* terra */
+  --muted:#a89fc4;
+  --faint:#6f6788;
+  --line:rgba(167,139,250,.20);
+  --line-soft:rgba(167,139,250,.10);
+  --ink:#0B0714;
+  --font:"Fraunces",Georgia,"Times New Roman",serif;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust:100%; }
+
+html, body{
+  background:
+    radial-gradient(1200px 600px at 12% -8%, rgba(167,139,250,.16), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, rgba(217,240,58,.08), transparent 55%),
+    radial-gradient(700px 700px at 95% 100%, rgba(200,116,60,.10), transparent 60%),
+    var(--bg) !important;
+  background-attachment: fixed !important;
+  color: var(--fg) !important;
+  font-family: var(--font) !important;
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.7 !important;
+  letter-spacing: .25px !important;
+  font-size: 16px !important;
+}
+/* legibilidade: texto maior em telas pequenas */
+@media screen and (max-width: 860px){ html{font-size: 15px;} }
+
+a, a:link, a:visited { color: var(--a1) !important; text-decoration: none; transition: color .2s; }
+a:hover { color: var(--a2) !important; }
+
+h1,h2,h3,h4,h5, .name, .title, .text-uppercase, .heading{
+  font-family: var(--font) !important;
+  color: var(--fg) !important;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+.container, .container-fluid { background: transparent !important; max-width: 1024px !important; margin: 0 auto !important; padding: 2.5rem 1.2rem !important; }
+
+/* ===== GRID centralizado, sidebar fixa, main fluido ===== */
+.main{ display: grid !important; grid-template-columns: 280px 1fr !important; gap: 2.5rem !important; margin: 0 auto !important; align-items: start !important; }
+.profile-card-wrapper{ flex: 0 0 280px !important; max-width: 280px !important; position: sticky !important; top: 2.5rem !important; height: fit-content !important; }
+.profile-card-wrapper .card{ width: 100% !important; }
+.card-wrapper.profile-card-wrapper + .card-wrapper{ flex: 1 1 0 !important; min-width: 0 !important; }
+.contact-details .info, .contact-details .info span, .social-links{ white-space: normal !important; word-break: break-word !important; }
+
+/* ===== MENU agrupado no canto esquerdo inferior (substitui floating-nav) ===== */
+.floating-nav-trigger, .floating-nav{ display: none !important; }
+.menu-left-bottom{
+  position: fixed !important; left: 1rem !important; bottom: 1.5rem !important;
+  display: flex !important; flex-direction: column !important; gap: .5rem !important;
+  z-index: 50 !important;
+}
+
+a, a:link, a:visited { color: var(--a1) !important; text-decoration: none; transition: color .2s; }
+a:hover { color: var(--a2) !important; }
+
+h1,h2,h3,h4,h5, .name, .title, .text-uppercase, .heading{
+  font-family: var(--font) !important;
+  color: var(--fg) !important;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+.container, .container-fluid { background: transparent !important; max-width: 1100px; }
+
+/* ===== Layout (sidebar + main, fix narrow col-md-3) ===== */
+.profile-card-wrapper { flex: 0 0 285px !important; max-width: 285px !important; }
+.profile-card-wrapper .card { width: 100% !important; }
+.card-wrapper.profile-card-wrapper + .card-wrapper { flex: 1 1 0 !important; min-width: 0 !important; }
+/* ensure long contact strings wrap instead of overflow */
+.contact-details .info, .contact-details .info span, .social-links{ white-space: normal !important; word-break: break-word !important; }
+
+/* ===== Cards (concentric radius, hairline) ===== */
+.card, .background-card, .profile-card, .card-nested, .floating-nav{
+  background: linear-gradient(180deg, rgba(20,16,31,.92), rgba(11,7,20,.92)) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 18px !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -28px rgba(0,0,0,.9) !important;
+  color: var(--fg) !important;
+  backdrop-filter: blur(6px);
+}
+.card-nested{ background: rgba(167,139,250,.04) !important; border-color: var(--line-soft) !important; border-radius: 14px !important; }
+
+/* ===== Section headings (chartreuse eyebrow) ===== */
+h4.text-uppercase, .section-title{
+  color: var(--a2) !important;
+  text-transform: uppercase;
+  letter-spacing: .22em;
+  font-size: .82rem !important;
+  font-weight: 600;
+  border-bottom: 1px solid var(--line) !important;
+  padding-bottom: .55rem;
+  margin-bottom: 1.1rem;
+  font-family: var(--font) !important;
+}
+h5.text-muted, .text-muted, .detail .info, .contact-details .info{
+  color: var(--muted) !important;
+  font-weight: 400;
+}
+.date{ color: var(--muted) !important; font-variant-numeric: tabular-nums; letter-spacing:.02em; }
+
+/* ===== Profile / name ===== */
+.profile-card .name-and-profession h3 { color: var(--fg) !important; font-size: 1.9rem; line-height:1.1; }
+.profile-card .name-and-profession h5 { color: var(--a1) !important; font-style: italic; font-weight: 500; }
+.profile-pic{ border: 2px solid var(--a1); box-shadow: 0 0 0 2px rgba(233,217,255,.15), 0 0 0 4px rgba(167,139,250,.12), 0 0 28px -6px rgba(167,139,250,.5); }
+.detail .icon, .icon{ color: var(--a1) !important; }
+
+/* ===== About / content ===== */
+.content p, .mop-wrapper p, .card-nested .content{
+  color: var(--fg) !important;
+  opacity: .94;
+  font-size: 1.02rem;
+}
+
+/* ===== Work / experience ===== */
+.background-details .detail .info h4, .background-details .name{
+  color: var(--a1) !important; font-weight: 600; font-size: 1.08rem;
+}
+.background-details .position, .background-details .studyType{ color: var(--fg) !important; font-style: italic; }
+.background-details .summary{ color: var(--muted) !important; }
+.background-details ul li, .content ul li{
+  color: var(--fg) !important; opacity:.9;
+  padding-left: .2rem;
+}
+.background-details ul li::marker{ color: var(--a2); }
+
+/* ===== Skills as pills ===== */
+.keywords, .tag, .keyword, .skill, .label-keyword{
+  background: rgba(167,139,250,.08) !important;
+  border: 1px solid var(--line) !important;
+  color: var(--fg) !important;
+  border-radius: 999px !important;
+  padding: .3rem .8rem !important;
+  display: inline-block;
+  margin: .25rem .3rem .25rem 0;
+  font-size: .82rem;
+  transition: border-color .2s, transform .15s;
+}
+.keywords:hover, .tag:hover, .skill:hover{ border-color: var(--a2) !important; transform: translateY(-1px); }
+
+/* ===== Bullet overrides (kill icomoon squares, force visible) ===== */
+.detail .icon i, .icon i, i[class^="icon-"], i[class*=" icon-"],
+i.icon-board, i.icon-office, i.icon-tools, i.icon-graduation-cap,
+i.icon-location, i.icon-phone, i.icon-mail, i.icon-language,
+i.icon-bars, i.icon-circle, i.icon-clock {
+  display: none !important;
+}
+/* visible bullets via ::marker + ::before fallback */
+.background-details ul li, .mop-wrapper ul li, .content ul li,
+.contact-details + ul li, ul.bullet-list li {
+  list-style: none;
+}
+.background-details ul li::before,
+.mop-wrapper ul li::before,
+.content ul li::before,
+.detail .icon::before {
+  content: "◆" !important;
+  color: var(--a2) !important;
+  font-size: 0.75rem !important;
+  display: inline-block !important;
+  width: 1em;
+  text-align: center;
+  margin-right: 0.5em !important;
+  padding-left: 0.05em !important;
+  font-family: var(--font), Georgia, serif !important;
+}
+.detail .icon::before {
+  content: "•" !important;
+  color: var(--a2) !important;
+  font-size: 0.9rem !important;
+  margin-right: 8px !important;
+}
+/* LinkedIn fallback */
+.social-links .link-linkedin:before,
+.social-links .link-linkedin.icon-linkedin:before {
+  content: "in · LinkedIn" !important;
+  font-family: var(--font), sans-serif !important !important;
+  color: var(--a1) !important;
+  background: rgba(167,139,250,.14) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 999px !important;
+  padding: .2rem .55rem !important;
+  font-size: .8rem !important;
+}
+.language .fluency{ color: var(--muted) !important; }
+
+hr{ border-color: var(--line) !important; }
+
+/* ===== Floating nav trigger ===== */
+.floating-nav-trigger{ background: var(--surface) !important; border:1px solid var(--line) !important; color: var(--a1) !important; }
+.floating-nav{ background: var(--surface) !important; }
+
+/* ===== Print ===== */
+@media print{
+  html, body, .container, .container-fluid{ background:#fff !important; color:#111 !important; }
+  .card, .background-card, .profile-card, .card-nested{ background:#f6f4fb !important; border-color:#ddd !important; box-shadow:none; }
+  h4.text-uppercase, .section-title{ color:#5b21b6 !important; }
+  a, .profile-card .name-and-profession h3, .background-details .name{ color:#5b21b6 !important; }
+  .profile-card .name-and-profession h5, .detail .info, .date, .text-muted{ color:#444 !important; }
+  .text-muted, .background-details .summary{ color:#555 !important; }
+}
