@@ -5,7 +5,7 @@
     "image": "profile.png",
     "email": "kaueaapsom@gmail.com",
     "url": "https://www.linkedin.com/in/aapson-santos-797364115",
-    "summary": "Systems analyst with 8 years of SAP FS-CD / Business Partner expertise across insurance, coinsurance and reinsurance. I design and deliver recurring-collections solutions — failed-debit recovery, Pix and digital-wallet integration, reconciliation and clearing — acting as both functional analyst and solution architect inside agile delivery cells, having led a team of 4. I also build and run my own multi-agent AI setup (LLM routing with fallback, offline RAG, human approval gates) and review AI output for correctness. Fit for AI evaluation work: I catch numeric hallucinations, spot broken reconciliation logic, write grading rubrics for finance answers and explain the reasoning step by step in clear written English.",
+    "summary": "Systems analyst with 8 years of SAP FS-CD / Business Partner expertise across insurance, coinsurance and reinsurance. I design and deliver recurring-collections solutions — failed-debit recovery, Pix and digital-wallet integration, reconciliation and clearing — as solution architect and functional lead on SAP ECC and S/4HANA, including the Guidewire–FS-CD integration; I implemented Pix from scratch for insurers and lead small delivery teams. I also build and run my own multi-agent AI setup (LLM routing with fallback, offline RAG, human approval gates) and review AI output for correctness. Fit for AI evaluation work: I catch numeric hallucinations, spot broken reconciliation logic, write grading rubrics for finance answers and explain the reasoning step by step in clear written English.",
     "location": {
       "city": "São Paulo",
       "region": "São Paulo",
@@ -32,15 +32,20 @@
     },
     {
       "name": "ConVista Consulting Brasil",
-      "position": "SAP FS-CD Consultant",
+      "position": "SAP FS-CD Solution Architect & Functional Lead",
       "startDate": "2020-09",
-      "summary": "Functional analyst on AMS and evolutive/corrective demands for large insurance clients, bridging business and technical specification.",
+      "summary": "Solution architect and functional lead for SAP FS-CD at Brazil's largest insurance group, on SAP ECC and S/4HANA.",
       "highlights": [
-        "Collections & Disbursements AMS at Bradesco Seguros: incident resolution, root-cause analysis and batch-job tracking across the billing cycle.",
-        "Proposals, functional specification and delivery of small and large developments for the Zurich insurance client.",
-        "Business + functional specification, testing, homologation and hypercare in an agile cell focused on new billing forms (Pix Automático, digital wallets), leading a team of 4.",
-        "Internal and client training: authored enablement material and taught classes of 20+ people.",
-        "Integrated Business Partner, customer and vendor master data at COPACOL."
+        "Architects new collection channels in SAP FS-CD: boleto + Pix, Pix Automático (recurring Pix), digital wallets and payment links.",
+        "Architects the integration between Guidewire and SAP FS-CD.",
+        "Owns the delivery cycle end to end: solution design, functional specification, validation of the development, testing, user-acceptance follow-up and production support.",
+        "Leads a team of 2.",
+        "Previous project — Implemented Pix from scratch for insurers in SAP FS-CD.",
+        "Previous project — Led a team of 4 in an agile cell for new billing forms (Pix, digital wallets): business and functional specification, testing, user acceptance and hypercare.",
+        "Previous project — Collections & Disbursements AMS for Brazil's largest insurance group: incident resolution, root-cause analysis and batch-job tracking across the billing cycle.",
+        "Previous project — Proposals, functional specification and delivery of small and large developments for a global insurance group.",
+        "Previous project — Integrated Business Partner, customer and vendor master data for an agribusiness cooperative.",
+        "Previous project — Internal and client training: authored enablement material and taught classes of 20+ people."
       ]
     },
     {
@@ -118,6 +123,15 @@
     },
     {
       "name": "SAP Business Partner (BP)"
+    },
+    {
+      "name": "SAP ECC & S/4HANA"
+    },
+    {
+      "name": "Guidewire ↔ SAP FS-CD integration"
+    },
+    {
+      "name": "Boleto, Pix Automático & payment links"
     },
     {
       "name": "Insurance billing & collections (recurring)"
